@@ -3477,6 +3477,10 @@ Not for visual generation, but related evaluations of other models like LLMs
 
 ### 6.3. Study
 
++ [Hint-AUC: Deterministic Region-based Hint Generation for Line Art Colorization Evaluation](https://doi.org/10.1109/TVCG.2026.3738401) (IEEE TVCG 2026)
+  [![Code](https://img.shields.io/github/stars/MADONOKOUKI/DetFill-with-DHT.svg?style=social&label=Official)](https://github.com/MADONOKOUKI/DetFill-with-DHT)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://madonokouki.github.io/projects/hintauc/)
+
 + [Early Failure Detection and Intervention in Video Diffusion Models](https://arxiv.org/abs/2603.14320) (2026-03-15)
 
 + [Error Analyses of Auto-Regressive Video Diffusion Models: A Unified Framework](https://arxiv.org/abs/2503.10704) (2025-03-12)
