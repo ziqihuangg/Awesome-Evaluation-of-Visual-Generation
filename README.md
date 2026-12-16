@@ -1046,6 +1046,9 @@ There are also recent works on new methods to measure visual similarity (more wi
 + [Edit-Compass & EditReward-Compass: A Unified Benchmark for Image Editing and Reward Modeling](https://arxiv.org/abs/2605.13062) (2026-05-13)
   [![Code](https://img.shields.io/github/stars/bxhsort/Edit-Compass-and-EditReward-Compass.svg?style=social&label=Official)](https://github.com/bxhsort/Edit-Compass-and-EditReward-Compass)
 
++ [RewardHarness: Self-Evolving Agentic Post-Training](https://arxiv.org/abs/2605.08703) (2026-05-09)
+  [![Code](https://img.shields.io/github/stars/TIGER-AI-Lab/RewardHarness.svg?style=social&label=Official)](https://github.com/TIGER-AI-Lab/RewardHarness)
+
 + [PlanViz: Evaluating Planning-Oriented Image Generation and Editing for Computer-Use Tasks](https://arxiv.org/abs/2602.06663) (2026-02-06)
   [![Code](https://img.shields.io/github/stars/lijunxian111/PlanViz.svg?style=social&label=Official)](https://github.com/lijunxian111/PlanViz)
 
