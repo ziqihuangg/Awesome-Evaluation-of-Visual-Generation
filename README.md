@@ -304,6 +304,11 @@ There are also recent works on new methods to measure visual similarity (more wi
 <a name="3.2."></a>
 ### 3.2. Evaluation of Text-to-Image Generation
 
++ [LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis](https://arxiv.org/abs/2611.06856) (2026-11-04, NeurIPS 2026)
+  [![Code](https://img.shields.io/github/stars/TIGER-AI-Lab/LongBanana.svg?style=social&label=Official)](https://github.com/TIGER-AI-Lab/LongBanana)
+  [![Hugging Face Dataset](https://img.shields.io/badge/Hugging%20Face-Dataset-blue)](https://huggingface.co/datasets/Kwai-Kolors/LongBanana)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://www.long-banana.com/)
+
 + [Simile Understanding in Text-to-Image Models: An Evaluation Framework](https://arxiv.org/abs/2608.04750) (2026-08-05)
 
 + [Can Text-to-Image Models Draw from the Right Frame of Reference?](https://arxiv.org/abs/2608.03357) (2026-08-04)
