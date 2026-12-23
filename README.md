@@ -615,7 +615,7 @@ There are also recent works on new methods to measure visual similarity (more wi
 + [PosterIQ: A Design Perspective Benchmark for Poster Understanding and Generation](https://arxiv.org/pdf/2603.24078) (2026-03-25)
   [![Code](https://img.shields.io/github/stars/ArtmeScienceLab/PosterIQ-Benchmark.svg?style=social&label=Official)](https://github.com/ArtmeScienceLab/PosterIQ-Benchmark)
 
-+ [MultiBanana: A Challenging Benchmark for Multi-Reference Text-to-Image Generation](https://arxiv.org/abs/2511.22989) (2025-11-28)
++ [MultiBanana: A Challenging Benchmark for Multi-Reference Text-to-Image Generation](https://arxiv.org/abs/2511.22989) (2025-11-28, CVPR 2026)
   [![Code](https://img.shields.io/github/stars/matsuolab/multibanana.svg?style=social&label=Official)](https://github.com/matsuolab/multibanana)
   [![Hugging Face Dataset](https://img.shields.io/badge/Hugging%20Face-Dataset-blue)](https://huggingface.co/datasets/kohsei/MultiBanana-Benchmark)
 + [GenExam: A Multidisciplinary Text-to-Image Exam](https://arxiv.org/abs/2509.14232) (2025-09-17)
@@ -2844,6 +2844,10 @@ Not for visual generation, but related evaluations of other models like LLMs
 
 + [Diffusion Model as a Noise-Aware Latent Reward Model for Step-Level Preference Optimization](https://arxiv.org/abs/2502.01051) (2025-02-03)
   [![Code](https://img.shields.io/github/stars/Kwai-Kolors/LPO.svg?style=social&label=Official)](https://github.com/Kwai-Kolors/LPO)
+
++ [Inference-Time Text-to-Video Alignment with Diffusion Latent Beam Search](https://arxiv.org/abs/2501.19252) (2025-01-31, NeurIPS 2025)
+  [![Code](https://img.shields.io/github/stars/shim0114/T2V-Diffusion-Search.svg?style=social&label=Official)](https://github.com/shim0114/T2V-Diffusion-Search)
+  [![Website](https://img.shields.io/badge/Website-9cf)](https://sites.google.com/view/t2v-dlbs)
 
 + [Can We Generate Images with CoT? Let's Verify and Reinforce Image Generation Step by Step](https://arxiv.org/abs/2501.13926) (2025-01-23)
   [![Code](https://img.shields.io/github/stars/ZiyuGuo99/Image-Generation-CoT.svg?style=social&label=Official)](https://github.com/ZiyuGuo99/Image-Generation-CoT)
